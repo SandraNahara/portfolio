@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Pomodoro",
+    "description": "Servicio de pomodoro, orientador de estudio eficiente de 25 minutos",
+    "stack": ["JavaScript", "Express", "PostgreSQL"],
+    "repo": "https://github.com/SandraNahara/Pomodoro",
+    "demo": "https://auth-api.tudominio.dev",
+    "image": "/assets/mi-app.png"
+  },
+  {
+    "title": "SaludAppIHM",
+    "description": "Aplicacion web para sacar citas en un medico local",
+    "stack": ["Angular", "HTML", "Tailwind"],
+    "repo": "https://github.com/SandraNahara/SaludAppIHM",
+    "demo": "https://dashboard.tudominio.dev"
+  }
+]
